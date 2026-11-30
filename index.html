@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1a">
+  <meta name="description" content="Ultra Mac is a thoughtful toolkit for a cleaner, more organized Mac. Scan, review, and take care of your Mac in one place.">
+  <title>Ultra Mac — A little more room to breathe.</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Ultra Mac home"><img src="assets/app-icon.png" alt=""><span>ultra<span>mac</span></span></a>
+      <nav aria-label="Main navigation"><a href="#about">About</a><a href="#download">Download</a><a href="#contact">Contact</a></nav>
+      <a class="nav-cta" href="#download">Get Ultra Mac <span aria-hidden="true">✳</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero section-shell" id="about">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-star">✳</span> A LITTLE CARE GOES A LONG WAY</div>
+        <h1>Give your Mac<br><em>room to breathe.</em></h1>
+        <p class="hero-description">A thoughtful toolkit for a cleaner, more organized Mac. Find what you don’t need, see what matters, and make space for the things you love.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#download"><span class="apple" aria-hidden="true">✦</span> Get Ultra Mac</a><a class="text-link" href="#features">Explore the features <span aria-hidden="true">↗</span></a></div>
+        <p class="hero-note"><span class="dot"></span> Made for macOS · Designed for a little more calm</p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="halo halo-one"></div><div class="halo halo-two"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><img src="assets/glass-care.png" alt=""><span class="spark spark-one">✳</span><span class="spark spark-two">✦</span><div class="floating-tag"><span>✧</span><div><strong>A little more space</strong><small>for the good stuff</small></div></div></div>
+      <div class="hero-bottom"><span>YOUR MAC, FEELING GOOD</span><span>01 / THE OVERVIEW</span></div>
+    </section>
+    <section class="intro section-shell" id="features">
+      <div class="section-kicker"><span>✳</span> YOUR SPACE, REIMAGINED</div>
+      <div class="intro-heading"><h2>More clarity.<br><em>Less clutter.</em></h2><p>From everyday cleanup to a closer look at what’s running, Ultra Mac brings the essentials together so your Mac feels a little easier to manage.</p></div>
+      <div class="feature-grid">
+        <article class="feature feature-large"><div class="feature-copy"><span class="feature-number">01 / MAKE SPACE</span><h3>A fresh start,<br>on your terms.</h3><p>Find caches, logs, old files, and other clutter. Review what you’ve selected before moving anything to the Trash.</p><span class="feature-pill">Cleanup &amp; My Clutter</span></div><img class="feature-img folder" src="assets/glass-folder.png" alt="" loading="lazy"></article>
+        <article class="feature feature-protect"><div class="feature-copy"><span class="feature-number">02 / STAY AWARE</span><h3>A clearer view<br>of protection.</h3><p>Scan selected files for malware and review browser privacy and startup items.</p><span class="feature-pill">Protection</span></div><img class="feature-img shield" src="assets/glass-shield.png" alt="" loading="lazy"></article>
+        <article class="feature feature-small"><div class="feature-icon">◉</div><span class="feature-number">03 / FIND YOUR FOCUS</span><h3>See the bigger picture.</h3><p>Explore what’s using space and keep an eye on system performance.</p><span class="feature-pill">Space Lens &amp; Performance</span></article>
+        <article class="feature feature-small"><div class="feature-icon purple">✧</div><span class="feature-number">04 / KEEP IT CLOSE</span><h3>Good things, on hand.</h3><p>See system metrics from the menu bar and make Ultra Mac feel like yours.</p><span class="feature-pill">Menu bar &amp; Settings</span></article>
+      </div>
+    </section>
+    <section class="philosophy section-shell"><div class="section-kicker"><span>✳</span> MADE FOR REAL LIFE</div><div class="philosophy-content"><div><h2>A little care.<br><em>A lot of clarity.</em></h2><p>Tools should help you feel in control. Ultra Mac gives you space to look, choose, and review before taking action.</p></div><div class="principles"><div><span>✦</span><div><h3>Made for Mac</h3><p>A native macOS experience, built with SwiftUI.</p></div></div><div><span>◌</span><div><h3>You’re in control</h3><p>Review cleanup selections before they move to Trash.</p></div></div><div><span>文</span><div><h3>Speaks your language</h3><p>Use Ultra Mac in English or Arabic.</p></div></div></div></div></section>
+    <section class="download-section section-shell" id="download"><div class="download-card"><div class="download-orb" aria-hidden="true"></div><div class="download-content"><div class="section-kicker"><span>✳</span> READY WHEN YOU ARE</div><h2>Let’s make some<br><em>breathing room.</em></h2><p>Bring a little more clarity to your Mac, one thoughtful step at a time.</p><div class="download-actions"><a id="download-button" class="button button-primary" href="https://github.com/HeshamReffat/ultra-mac/releases" target="_blank" rel="noopener noreferrer">View releases</a><div class="release-info" id="release-info" aria-live="polite">Checking for the latest release…</div></div><p class="compatibility">macOS 14 or later · Apple silicon &amp; Intel</p><p class="download-disclaimer">The current build is not Developer ID signed or notarized; macOS may show a security warning. The bundled malware scanner requires macOS 14.8 or later.</p><a class="checksum" id="checksum-link" hidden target="_blank" rel="noopener noreferrer">Download SHA-256 checksum</a></div><img src="assets/app-icon.png" class="download-icon" alt="" loading="lazy"></div></section>
+    <section class="contact section-shell" id="contact"><div><div class="section-kicker"><span>✳</span> LET’S CONNECT</div><h2>Have a question?<br><em>We’re listening.</em></h2><p>Have feedback, found an issue, or want to follow along? Get in touch through GitHub.</p></div><div class="contact-actions"><a href="https://github.com/HeshamReffat/ultra-mac/issues" target="_blank" rel="noopener noreferrer" class="button button-outline">Open an issue</a><a href="https://github.com/HeshamReffat/ultra-mac" target="_blank" rel="noopener noreferrer" class="text-link">Visit the project <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="footer section-shell"><a class="brand" href="#top"><img src="assets/app-icon.png" alt=""><span>ultra<span>mac</span></span></a><p>A little more room to breathe.</p><div><a href="#about">About</a><a href="#download">Download</a><a href="#contact">Contact</a></div><small>© <span id="year"></span> Ultra Mac</small></footer>
+</body>
+</html>
