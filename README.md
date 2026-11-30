@@ -14,11 +14,11 @@ Then visit http://localhost:8000. The site is not published by this project.
 
 ## Downloads
 
-`app.js` reads the latest **published, non-prerelease** release from `HeshamReffat/ultra-mac` via GitHub's public API, finds an uploaded `.dmg` asset, and displays its version, release date, and size. It links an uploaded checksum asset when available. If the repository or release is private, there is no published release or DMG, or the API is unavailable or rate limited, the page links to the releases page instead. Do not put GitHub tokens in this static site. To use another repository, update `owner`, `repository`, and the corresponding links in `index.html`.
+`app.js` reads public releases from `HeshamReffat/ultra-mac-website` and links directly to the uploaded DMG. It prefers a published stable build and labels the download as a prerelease when only a prerelease build is available. If no DMG is available or the API request fails, the page links to GitHub Releases. The private app repository publishes the DMG and release notes through GitHub Actions.
 
 ## Contact
 
-The contact section currently links to GitHub Issues and the project. Replace or supplement those links with a support email when available.
+For questions, feedback, or issues, email [heshamreffat60@gmail.com](mailto:heshamreffat60@gmail.com).
 
 ## Publishing
 
